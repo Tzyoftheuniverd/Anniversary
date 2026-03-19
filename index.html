@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 Years 3 Months Anniversary</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        
+        body {
+            height: 105vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: url("download.gif") no-repeat center/cover;
+            overflow: hidden;
+        }
+        /* Glass Card */
+        
+        .card {
+            backdrop-filter: blur(6px) saturate(140%);
+            -webkit-backdrop-filter: blur(6px) saturate(140%);
+            background: rgba(255, 255, 255, 0.07);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25), inset 0 0 10px rgba(255, 255, 255, 0.15);
+            padding: 40px;
+            max-width: 650px;
+            text-align: center;
+            color: rgb(10, 10, 10);
+            animation: fadeIn 2s ease;
+        }
+        /* Photo section */
+        
+        .photos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .person {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .photos img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: 0.3s;
+        }
+        
+        .photos img:hover {
+            transform: scale(1.1);
+        }
+        
+        .person p {
+            margin-top: 10px;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #222;
+            text-shadow: 0 2px 6px rgba(255, 255, 255, 0.7);
+        }
+        /* Text */
+        
+        .card h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .card h2 {
+            color: #f50672;
+            margin-bottom: 20px;
+        }
+        
+        .caption {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+        
+        .hearts {
+            font-size: 28px;
+            margin-top: 20px;
+            animation: float 2s infinite alternate;
+        }
+        /* animations */
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes float {
+            from {
+                transform: translateY(0);
+            }
+            to {
+                transform: translateY(-10px);
+            }
+        }
+        /* Mobile */
+        
+        @media(max-width:600px) {
+            .card {
+                margin: 20px;
+                padding: 25px;
+            }
+            .photos img {
+                width: 90px;
+                height: 90px;
+            }
+            .card h1 {
+                font-size: 1.8rem;
+            }
+            .caption {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="photos">
+
+            <div class="person">
+                <img src="chet.jpg" alt="Chet">
+
+            </div>
+
+            <div class="person">
+                <img src="ning.jpg" alt="Ning">
+
+            </div>
+
+        </div>
+
+        <h1>Happy Anniversary 💖</h1>
+
+        <h2>5 Years & 3 Months <br> 1917Day</h2>
+
+        <p class="caption">
+            Five years and three months with you has been the most beautiful journey of my life. Every laugh, every little moment, and every memory we share makes my world brighter and warmer.
+            <br><br> No matter how many days go by, my heart will always choose you—again and again, without hesitation.
+            <br><br> Thank you for being my happiness, my safe place, my peace, and my forever love. I love you more than words can ever explain. 💕
+        </p>
+
+        <div class="hearts">❤️ 💗 ❤️</div>
+
+    </div>
+
+    <script>
+        setInterval(() => {
+
+            let heart = document.createElement("div");
+            heart.innerHTML = "💖";
+
+            heart.style.position = "absolute";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.bottom = "-20px";
+            heart.style.fontSize = (20 + Math.random() * 30) + "px";
+            heart.style.animation = "rise 5s linear";
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+
+        }, 800);
+
+        let style = document.createElement("style");
+        style.innerHTML = `
+        @keyframes rise{
+            0%{transform:translateY(0);opacity:1;}
+            100%{transform:translateY(-110vh);opacity:0;}
+        }`;
+        document.head.appendChild(style);
+    </script>
+
+</body>
+
+</html>
